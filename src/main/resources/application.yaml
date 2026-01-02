@@ -1,3 +1,7 @@
 spring:
   application:
     name: mybuddy
+  datasource:
+    url: jdbc:mysql://localhost:3306/mybuddydb
+    username: user
+    password: user
